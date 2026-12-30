@@ -1,4 +1,4 @@
-const CACHE_NAME = 'medical-v1.5.0';
+const CACHE_NAME = 'medical-v1.5.1';
 const urlsToCache = [
   './',
   'css/styles.css',
@@ -103,6 +103,8 @@ const urlsToCache = [
   'pages/消化器内科/化学療法/SP+Tmab.html',
   'pages/消化器内科/化学療法/Atezo+Beva.html',
   'pages/消化器内科/化学療法/Nivo+Ipi2.html',
+  'pages/消化器内科/化学療法/STRIDE.html',
+  'pages/消化器内科/化学療法/LEN+TACE.html',
   'images/HOME.png',
   'images/DM/ada.avif',
   'images/DM/egfr1.avif',
